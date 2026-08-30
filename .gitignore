@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+installer_output/
+jobs/
+runtime/
+resources/models/
+ui_preview*.png
+AI_преобразователь_с_кадром.png
+*.sqlite3
+
